@@ -6,3 +6,12 @@ In our wiki we have...
 * Steps to create HTML and CSS
 * How to use JavaScript
 * How to add extra features
+
+
+***
+How to start creating a page:
+1. Look at the skeleton tab on the right and create the necessary files and add the provided code to them
+2. Go through the different styles and find a website style you are interested in recreating
+3. Look for the style information in the right hand side bar
+4. Read through the documentation and code as you go
+5. Have fun!
