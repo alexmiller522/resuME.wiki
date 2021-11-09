@@ -12,6 +12,16 @@ In our wiki we have...
 How to start creating a page:
 1. Look at the skeleton tab on the right and create the necessary files and add the provided code to them
 2. Go through the different styles and find a website style you are interested in recreating
-3. Look for the style information in the right-hand side bar
+3. Look for the style information in the right-hand sidebar
 4. Read through the documentation and code as you go
 5. Have fun!
+
+
+***
+How to contribute:
+1. Look through our styles to make sure your idea isn't there already
+2. Fork the project
+3. Create a CSS and HTML file 
+4. You can create an entire webpage or just create elements that can be used on a webpage (e.g. a response box to send emails)
+5. Document the process so others can follow your steps
+6. Make a pull request
