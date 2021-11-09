@@ -24,9 +24,10 @@ How to contribute:
 3. Create a CSS and HTML file 
 4. You can create an entire webpage or just create elements that can be used on a webpage (e.g. a response box to send emails)
 5. Document the process so others can follow your steps
-6. Make a pull request
-7. Once your request has been approved, go to the wiki and add a new page
-8. Follow the Documentation format to format your wiki page
+6. If possible, create an unfilled and filled out version so users can see what a final version would look like, but can also use the unfilled version
+7. Make a pull request
+8. Once your request has been approved, go to the wiki and add a new page
+9. Follow the Documentation format to format your wiki page
 
 
 Thank you!!!
