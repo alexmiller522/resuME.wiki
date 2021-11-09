@@ -1,0 +1,1 @@
+Information about style 1
