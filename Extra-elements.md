@@ -1,1 +1,0 @@
-This folder has all of the extra elements that you can add to your page
