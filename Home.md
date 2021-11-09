@@ -25,3 +25,7 @@ How to contribute:
 4. You can create an entire webpage or just create elements that can be used on a webpage (e.g. a response box to send emails)
 5. Document the process so others can follow your steps
 6. Make a pull request
+7. Once your request has been approved, go to the wiki and add a new page (if your contribution was an element, go to the extra elements folder on the right and add the page in there)
+
+
+Thank you!!!
