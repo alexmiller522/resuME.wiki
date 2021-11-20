@@ -78,5 +78,8 @@ This is what it should look like if we try to run the page:
 This is what it should look like if we try to run the page:
 
 
-17. Go to projects.html
+17. Go to projects.html. Here we will use a href tag to turn our project name into a link. This link will bring us to our project page. Below it, write in a paragraph tag what the project is about. 
 
+This is what it should look like if we try to run the page:
+
+18. Go to the experiences.html. This is where you can talk about all of your experiences. this will be similar to the projects page if you want to link the company's website. 
