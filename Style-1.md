@@ -82,4 +82,12 @@ This is what it should look like if we try to run the page:
 
 This is what it should look like if we try to run the page:
 
-18. Go to the experiences.html. This is where you can talk about all of your experiences. this will be similar to the projects page if you want to link the company's website. 
+18. Go to the experiences.html. This is where you can talk about all of your experiences. We will create a paragraph tag and have a \<r> tag which we will create so we can make half of it float right. Inside the \<p> tag put the company name and then the dates you worked there. \<p>Github April 2030 - June 2040\</p>, now add the <r> tag around the dates, \<p>Github \<r> April 2030 - June 2040 \</r>\</p>
+
+19. Go to the style.css and create a new style for p r {} and add the code below
+
+20. Now to add the list of things you did at that company. Create an unsorted list by using the tag \<ul> to create the list and \<li> for all of the bullets you want
+
+21. Add style for .Tab ul {}. 
+
+22. Finally, go to contacts.html and put the information you want to share with others on how they contact you. You can also add a link to your LinkedIn so they can connect with you on there.
